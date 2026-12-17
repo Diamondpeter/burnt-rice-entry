@@ -12,14 +12,14 @@ import os
 
 STEPS = (
     # Separate: heat off first, lift only the pale top layer away.
-    "1. Off the heat, don't stir. Spoon the pale top rice into a clean "
-    "bowl, leaving the scorched layer behind.",
+    "1. Off heat, don't stir. Spoon pale top rice into a clean bowl, "
+    "leaving the scorched layer.",
     # Deodorise: covered rest lets a bread slice drink the smoke.
-    "2. Cover 5 minutes with a white-bread slice laid on top to absorb "
-    "the burnt smell; throw the bread away.",
+    "2. Cover 5 minutes with a white-bread slice on top to absorb the "
+    "burnt smell; discard it.",
     # Finish: fork, not spoon, keeps grains separate; lemon only if needed.
-    "3. Fluff gently with a fork, add a squeeze of lemon if any smell "
-    "lingers, and serve at once.",
+    "3. Fluff with a fork, add a squeeze of lemon if smell lingers, "
+    "serve at once.",
 )
 
 
